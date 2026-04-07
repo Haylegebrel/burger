@@ -1,0 +1,148 @@
+/* ===== SHARED PAGE STYLES ===== */
+
+/* Active nav link */
+.nav-links a.active { color: var(--red); }
+.nav-links a.active::after { width: 100%; }
+
+/* Page Hero */
+.page-hero {
+  min-height: 55vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  background-size: cover;
+  background-position: center;
+  text-align: center;
+}
+.drinks-hero { background-image: url('Jebena023-01-01.jpg'); }
+.vibes-hero  { background-image: url('2025-04-10.jpg'); }
+
+.page-hero-content {
+  position: relative;
+  z-index: 1;
+  color: #fff;
+  padding: 0 20px;
+}
+.page-hero-content h1 {
+  font-family: 'Oswald', sans-serif;
+  font-size: clamp(2.5rem, 6vw, 4.5rem);
+  margin: 12px 0 16px;
+}
+.page-hero-content p {
+  font-size: 1.1rem;
+  color: rgba(255,255,255,0.85);
+  max-width: 500px;
+  margin: 0 auto;
+}
+
+/* ===== DRINKS ===== */
+.drinks-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 28px;
+}
+.drink-card {
+  border-radius: var(--radius);
+  overflow: hidden;
+  box-shadow: var(--shadow);
+  background: #fff;
+  transition: transform 0.3s;
+}
+.drink-card:hover { transform: translateY(-8px); }
+.drink-img { height: 220px; overflow: hidden; }
+.drink-img img { width: 100%; height: 100%; object-fit: cover; transition: transform 0.4s; }
+.drink-card:hover .drink-img img { transform: scale(1.08); }
+.drink-info { padding: 20px; }
+.drink-info h3 { font-family: 'Oswald', sans-serif; font-size: 1.2rem; margin-bottom: 8px; }
+.drink-info p { color: var(--gray); font-size: 0.9rem; line-height: 1.5; margin-bottom: 16px; }
+
+/* ===== VIBES INTRO ===== */
+.vibe-intro { background: var(--light); }
+.vibe-intro-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 70px;
+  align-items: center;
+}
+.vibe-text h2 { margin-bottom: 20px; }
+.vibe-text p { color: var(--gray); line-height: 1.8; margin-bottom: 16px; }
+.vibe-features {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+  margin-top: 28px;
+}
+.vibe-feat {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  background: #fff;
+  padding: 14px 18px;
+  border-radius: 10px;
+  box-shadow: 0 2px 12px rgba(0,0,0,0.07);
+  font-weight: 600;
+  font-size: 0.9rem;
+}
+.vibe-feat i { color: var(--red); font-size: 1.1rem; }
+
+.vibe-img-stack { position: relative; }
+.vibe-img-main {
+  width: 100%;
+  height: 460px;
+  object-fit: cover;
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+}
+.vibe-img-float {
+  position: absolute;
+  bottom: -30px;
+  right: -30px;
+  width: 55%;
+  height: 220px;
+  object-fit: cover;
+  border-radius: var(--radius);
+  border: 5px solid #fff;
+  box-shadow: var(--shadow);
+}
+
+/* ===== VIBES MASONRY ===== */
+.vibes-masonry {
+  columns: 4;
+  column-gap: 12px;
+}
+.vibe-item {
+  break-inside: avoid;
+  margin-bottom: 12px;
+  border-radius: 8px;
+  overflow: hidden;
+}
+.vibe-item img {
+  width: 100%;
+  display: block;
+  transition: transform 0.4s;
+}
+.vibe-item:hover img { transform: scale(1.05); }
+.vibe-item.tall img { height: 320px; object-fit: cover; }
+
+/* ===== VIBE CTA ===== */
+.vibe-cta { background: var(--light); }
+
+/* ===== RESPONSIVE ===== */
+@media (max-width: 1024px) {
+  .drinks-grid { grid-template-columns: repeat(2, 1fr); }
+  .vibes-masonry { columns: 3; }
+}
+
+@media (max-width: 768px) {
+  .drinks-grid { grid-template-columns: 1fr; }
+  .vibe-intro-grid { grid-template-columns: 1fr; gap: 40px; }
+  .vibe-img-float { display: none; }
+  .vibe-img-main { height: 300px; }
+  .vibes-masonry { columns: 2; }
+  .vibe-features { grid-template-columns: 1fr; }
+}
+
+@media (max-width: 480px) {
+  .vibes-masonry { columns: 2; }
+}

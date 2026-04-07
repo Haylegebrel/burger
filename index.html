@@ -1,0 +1,347 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Burger House</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;600;700&family=Open+Sans:wght@400;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+</head>
+<body>
+
+  <!-- TOP BAR -->
+  <div class="topbar">
+    <div class="topbar-container">
+      <div class="topbar-left">
+        <span><i class="fas fa-phone"></i> +1 (555) 123-4567</span>
+        <span><i class="fas fa-envelope"></i> hello@burgerhouse.com</span>
+      </div>
+      <div class="topbar-right">
+        <span><i class="fas fa-clock"></i> Mon–Sun: 10:00 AM – 11:00 PM</span>
+        <div class="topbar-social">
+          <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+          <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+          <a href="#" aria-label="TikTok"><i class="fab fa-tiktok"></i></a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- NAV -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-container">
+      <a href="#home" class="logo">🍔 Burger House</a>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#menu">Menu</a></li>
+        <li><a href="#gallery">Gallery</a></li>
+        <li><a href="drinks.html">Drinks</a></li>
+        <li><a href="vibes.html">Vibes</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <section class="hero" id="home">
+    <div class="hero-overlay"></div>
+    <div class="hero-content">
+      <p class="hero-sub">Fresh · Juicy · Delicious</p>
+      <h1>Taste the <span>Difference</span></h1>
+      <p class="hero-desc">Handcrafted burgers made with premium ingredients, grilled to perfection every single time.</p>
+      <div class="hero-btns">
+        <a href="#menu" class="btn btn-primary">View Menu</a>
+        <a href="#contact" class="btn btn-outline">Order Now</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section class="about section" id="about">
+    <div class="container about-grid">
+      <div class="about-img">
+        <img src="Burger010-01.jpg" alt="Our signature burger" />
+      </div>
+      <div class="about-text">
+        <span class="section-tag">Our Story</span>
+        <h2>We're Passionate About <span>Great Burgers</span></h2>
+        <p>At Burger House, every burger is a masterpiece. We source the freshest local ingredients, hand-press our patties daily, and bake our buns in-house. No shortcuts, just pure flavor.</p>
+        <p>Since 2015, we've been serving the community with love, fire, and a whole lot of cheese.</p>
+        <div class="stats">
+          <div class="stat"><strong>50+</strong><span>Menu Items</span></div>
+          <div class="stat"><strong>10K+</strong><span>Happy Customers</span></div>
+          <div class="stat"><strong>9+</strong><span>Years of Flavor</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- MENU -->
+  <section class="menu section" id="menu">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Our Menu</span>
+        <h2>Signature <span>Burgers</span></h2>
+        <p>Every item is crafted with care. Pick your favorite or try them all.</p>
+      </div>
+      <div class="menu-grid">
+        <div class="menu-card">
+          <div class="menu-img"><img src="photo_5884349236018002718_x.jpg" alt="Classic Smash" /></div>
+          <div class="menu-info">
+            <h3>Classic Smash</h3>
+            <p>Double smash patty, cheddar, pickles, special sauce</p>
+            <div class="menu-footer"><span class="price">500 Birr</span><button class="btn btn-sm">Order</button></div>
+          </div>
+        </div>
+        <div class="menu-card">
+          <div class="menu-img"><img src="photo_5884349236018002720_x.jpg" alt="BBQ Bacon Stack" /></div>
+          <div class="menu-info">
+            <h3>BBQ Bacon Stack</h3>
+            <p>Beef patty, crispy bacon, BBQ sauce, onion rings</p>
+            <div class="menu-footer"><span class="price">750 Birr</span><button class="btn btn-sm">Order</button></div>
+          </div>
+        </div>
+        <div class="menu-card">
+          <div class="menu-img"><img src="photo_5884349236018002721_x.jpg" alt="Spicy Inferno" /></div>
+          <div class="menu-info">
+            <h3>Spicy Inferno</h3>
+            <p>Jalapeños, pepper jack, sriracha mayo, crispy chicken</p>
+            <div class="menu-footer"><span class="price">650 Birr</span><button class="btn btn-sm">Order</button></div>
+          </div>
+        </div>
+        <div class="menu-card">
+          <div class="menu-img"><img src="photo_5884349236018002722_x.jpg" alt="Mushroom Swiss" /></div>
+          <div class="menu-info">
+            <h3>Mushroom Swiss</h3>
+            <p>Sautéed mushrooms, Swiss cheese, garlic aioli</p>
+            <div class="menu-footer"><span class="price">600 Birr</span><button class="btn btn-sm">Order</button></div>
+          </div>
+        </div>
+        <div class="menu-card">
+          <div class="menu-img"><img src="photo_5884349236018002723_x.jpg" alt="The Veggie" /></div>
+          <div class="menu-info">
+            <h3>The Veggie</h3>
+            <p>Black bean patty, avocado, tomato, lettuce, chipotle</p>
+            <div class="menu-footer"><span class="price">550 Birr</span><button class="btn btn-sm">Order</button></div>
+          </div>
+        </div>
+        <div class="menu-card">
+          <div class="menu-img"><img src="photo_5884349236018002724_x.jpg" alt="Truffle Deluxe" /></div>
+          <div class="menu-info">
+            <h3>Truffle Deluxe</h3>
+            <p>Wagyu beef, truffle mayo, caramelized onions, brie</p>
+            <div class="menu-footer"><span class="price">1,000 Birr</span><button class="btn btn-sm">Order</button></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- GALLERY -->
+  <section class="gallery section" id="gallery">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Gallery</span>
+        <h2>Food <span>Porn</span></h2>
+        <p>Because eating with your eyes first is totally valid.</p>
+      </div>
+      <div class="gallery-grid">
+        <div class="gallery-item"><img src="photo_5776141851437415063_y.jpg" alt="Gallery" /></div>
+        <div class="gallery-item"><img src="photo_5776141851437415064_y.jpg" alt="Gallery" /></div>
+        <div class="gallery-item"><img src="photo_5776141851437415065_y.jpg" alt="Gallery" /></div>
+        <div class="gallery-item"><img src="photo_5776141851437415066_y.jpg" alt="Gallery" /></div>
+        <div class="gallery-item"><img src="photo_5776141851437415067_y.jpg" alt="Gallery" /></div>
+        <div class="gallery-item"><img src="photo_5776141851437415068_y.jpg" alt="Gallery" /></div>
+        <div class="gallery-item"><img src="photo_5776141851437415069_y.jpg" alt="Gallery" /></div>
+        <div class="gallery-item"><img src="photo_5776141851437415070_y.jpg" alt="Gallery" /></div>
+        <div class="gallery-item"><img src="photo_5884349236018002725_y.jpg" alt="Gallery" /></div>
+        <div class="gallery-item"><img src="photo_5884349236018002726_y.jpg" alt="Gallery" /></div>
+        <div class="gallery-item"><img src="photo_5884349236018002727_y.jpg" alt="Gallery" /></div>
+        <div class="gallery-item"><img src="photo_5884349236018002728_y.jpg" alt="Gallery" /></div>
+        <div class="gallery-item"><img src="photo_5884349236018002729_x.jpg" alt="Gallery" /></div>
+        <div class="gallery-item"><img src="photo_5884349236018002730_x.jpg" alt="Gallery" /></div>
+        <div class="gallery-item"><img src="photo_5884349236018002731_x.jpg" alt="Gallery" /></div>
+        <div class="gallery-item"><img src="photo_5884349236018002732_x.jpg" alt="Gallery" /></div>
+        <div class="gallery-item"><img src="photo_5884349236018002719_y.jpg" alt="Gallery" /></div>
+        <div class="gallery-item"><img src="2022-10-12UJ.jpg" alt="Gallery" /></div>
+        <div class="gallery-item"><img src="2025-04-10.jpg" alt="Gallery" /></div>
+        <div class="gallery-item"><img src="2025-04-11.jpg" alt="Gallery" /></div>
+        <div class="gallery-item"><img src="2025-04-14.jpg" alt="Gallery" /></div>
+        <div class="gallery-item"><img src="ddd.jpg" alt="Gallery" /></div>
+        <div class="gallery-item"><img src="DGS.jpg" alt="Gallery" /></div>
+        <div class="gallery-item"><img src="dtdu.jpg" alt="Gallery" /></div>
+        <div class="gallery-item"><img src="fdz.jpg" alt="Gallery" /></div>
+        <div class="gallery-item"><img src="FGJDG.jpg" alt="Gallery" /></div>
+        <div class="gallery-item"><img src="FYT.jpg" alt="Gallery" /></div>
+        <div class="gallery-item"><img src="HH.jpg" alt="Gallery" /></div>
+        <div class="gallery-item"><img src="OO.jpg" alt="Gallery" /></div>
+        <div class="gallery-item"><img src="RRED.jpg" alt="Gallery" /></div>
+        <div class="gallery-item"><img src="SHS.jpg" alt="Gallery" /></div>
+        <div class="gallery-item"><img src="SRS.jpg" alt="Gallery" /></div>
+        <div class="gallery-item"><img src="unnamed.jpg" alt="Gallery" /></div>
+        <div class="gallery-item"><img src="unnamedAD.jpg" alt="Gallery" /></div>
+        <div class="gallery-item"><img src="unnameddf.jpg" alt="Gallery" /></div>
+        <div class="gallery-item"><img src="unnamedDGBG.jpg" alt="Gallery" /></div>
+        <div class="gallery-item"><img src="unnamedDGHD.jpg" alt="Gallery" /></div>
+        <div class="gallery-item"><img src="unnameddrts.jpg" alt="Gallery" /></div>
+        <div class="gallery-item"><img src="unnamedds.jpg" alt="Gallery" /></div>
+        <div class="gallery-item"><img src="unnameddsz.jpg" alt="Gallery" /></div>
+        <div class="gallery-item"><img src="unnameddzgfd.jpg" alt="Gallery" /></div>
+        <div class="gallery-item"><img src="unnamedFB.jpg" alt="Gallery" /></div>
+        <div class="gallery-item"><img src="unnamedFGHD.jpg" alt="Gallery" /></div>
+        <div class="gallery-item"><img src="unnamedfgsg.jpg" alt="Gallery" /></div>
+        <div class="gallery-item"><img src="unnamedFH.jpg" alt="Gallery" /></div>
+        <div class="gallery-item"><img src="unnamedg.jpg" alt="Gallery" /></div>
+        <div class="gallery-item"><img src="unnamedGTRD.jpg" alt="Gallery" /></div>
+        <div class="gallery-item"><img src="unnamedKIK.jpg" alt="Gallery" /></div>
+        <div class="gallery-item"><img src="unnamedrys.jpg" alt="Gallery" /></div>
+        <div class="gallery-item"><img src="unnamedSERGS.jpg" alt="Gallery" /></div>
+        <div class="gallery-item"><img src="unnamedSH.jpg" alt="Gallery" /></div>
+        <div class="gallery-item"><img src="unnamedsrgs.jpg" alt="Gallery" /></div>
+        <div class="gallery-item"><img src="unnamedSRTHD.jpg" alt="Gallery" /></div>
+        <div class="gallery-item"><img src="unnamedSRTHS.jpg" alt="Gallery" /></div>
+        <div class="gallery-item"><img src="unnamedXFHZ.jpg" alt="Gallery" /></div>
+        <div class="gallery-item"><img src="VFXDFG.jpg" alt="Gallery" /></div>
+        <div class="gallery-item"><img src="ZDFG.jpg" alt="Gallery" /></div>
+        <div class="gallery-item"><img src="ZFG.jpg" alt="Gallery" /></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TESTIMONIALS -->
+  <section class="testimonials section">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Reviews</span>
+        <h2>What People <span>Say</span></h2>
+      </div>
+      <div class="testi-grid">
+        <div class="testi-card">
+          <div class="stars">★★★★★</div>
+          <p>"Best burger I've ever had. The smash patty is absolutely insane. Will be back every week!"</p>
+          <strong>— Hayle</strong>
+        </div>
+        <div class="testi-card">
+          <div class="stars">★★★★★</div>
+          <p>"The BBQ Bacon Stack is a game changer. Crispy, juicy, and the sauce is fire. 10/10."</p>
+          <strong>— Liyu</strong>
+        </div>
+        <div class="testi-card">
+          <div class="stars">★★★★★</div>
+          <p>"Even the veggie burger is incredible here. Fresh ingredients, great vibes, fast service."</p>
+          <strong>— Sura</strong>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section class="contact section" id="contact">
+    <div class="container contact-grid">
+      <div class="contact-info">
+        <span class="section-tag">Get In Touch</span>
+        <h2>Visit Us or <span>Order Online</span></h2>
+        <div class="info-item"><i class="fas fa-map-marker-alt"></i><p>123 Burger Lane, Food City, FC 45678</p></div>
+        <div class="info-item"><i class="fas fa-phone"></i><p>+1 (555) 123-4567</p></div>
+        <div class="info-item"><i class="fas fa-clock"></i><p>Mon–Sun: 10:00 AM – 11:00 PM</p></div>
+        <div class="info-item"><i class="fas fa-envelope"></i><p>hello@burgerhouse.com</p></div>
+        <div class="social-links">
+          <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+          <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+          <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+          <a href="#" aria-label="TikTok"><i class="fab fa-tiktok"></i></a>
+        </div>
+      </div>
+      <form class="contact-form" onsubmit="handleSubmit(event)">
+        <h3>Place an Order</h3>
+        <input type="text" placeholder="Your Name" required />
+        <input type="tel" placeholder="Phone Number" required />
+        <input type="email" placeholder="Email Address" />
+        <select>
+          <option value="" disabled selected>Select Item</option>
+          <option>Classic Smash - 500 Birr</option>
+          <option>BBQ Bacon Stack - 750 Birr</option>
+          <option>Spicy Inferno - 650 Birr</option>
+          <option>Mushroom Swiss - 600 Birr</option>
+          <option>The Veggie - 550 Birr</option>
+          <option>Truffle Deluxe - 1,000 Birr</option>
+        </select>
+        <textarea placeholder="Special instructions..." rows="4"></textarea>
+        <button type="submit" class="btn btn-primary" style="width:100%">Send Order</button>
+        <p class="form-msg" id="formMsg"></p>
+      </form>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div class="footer-col footer-brand">
+        <p class="footer-logo">🍔 Burger House</p>
+        <p>Handcrafted burgers made with premium ingredients, grilled to perfection every single time.</p>
+        <div class="footer-social">
+          <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+          <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+          <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+          <a href="#" aria-label="TikTok"><i class="fab fa-tiktok"></i></a>
+        </div>
+      </div>
+      <div class="footer-col">
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="#home"><i class="fas fa-chevron-right"></i> Home</a></li>
+          <li><a href="#about"><i class="fas fa-chevron-right"></i> About Us</a></li>
+          <li><a href="#menu"><i class="fas fa-chevron-right"></i> Menu</a></li>
+          <li><a href="#gallery"><i class="fas fa-chevron-right"></i> Gallery</a></li>
+          <li><a href="drinks.html"><i class="fas fa-chevron-right"></i> Drinks</a></li>
+          <li><a href="vibes.html"><i class="fas fa-chevron-right"></i> Vibes</a></li>
+          <li><a href="#contact"><i class="fas fa-chevron-right"></i> Contact</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Our Menu</h4>
+        <ul>
+          <li><a href="#menu"><i class="fas fa-chevron-right"></i> Classic Smash</a></li>
+          <li><a href="#menu"><i class="fas fa-chevron-right"></i> BBQ Bacon Stack</a></li>
+          <li><a href="#menu"><i class="fas fa-chevron-right"></i> Spicy Inferno</a></li>
+          <li><a href="#menu"><i class="fas fa-chevron-right"></i> Mushroom Swiss</a></li>
+          <li><a href="#menu"><i class="fas fa-chevron-right"></i> The Veggie</a></li>
+          <li><a href="#menu"><i class="fas fa-chevron-right"></i> Truffle Deluxe</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Contact Us</h4>
+        <ul class="footer-contact">
+          <li><i class="fas fa-map-marker-alt"></i> 123 Burger Lane, Food City</li>
+          <li><i class="fas fa-phone"></i> +1 (555) 123-4567</li>
+          <li><i class="fas fa-envelope"></i> hello@burgerhouse.com</li>
+          <li><i class="fas fa-clock"></i> Mon–Sun: 10AM – 11PM</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2026 Burger House. All rights reserved. Made with ❤️ and fire.</p>
+      <div class="footer-bottom-links">
+        <a href="#">Privacy Policy</a>
+        <a href="#">Terms of Service</a>
+        <a href="#">Cookie Policy</a>
+      </div>
+    </div>
+  </footer>
+
+  <a href="#home" class="back-to-top" id="backToTop" aria-label="Back to top"><i class="fas fa-chevron-up"></i></a>
+
+  <!-- WHATSAPP FLOAT -->
+  <a href="https://wa.me/251712774823" target="_blank" class="whatsapp-float" aria-label="Chat on WhatsApp">
+    <i class="fab fa-whatsapp"></i>
+    <span class="wa-tooltip">Chat with us</span>
+  </a>
+
+  <script src="script.js"></script>
+</body>
+</html>
